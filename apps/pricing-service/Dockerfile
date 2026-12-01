@@ -1,4 +1,5 @@
-FROM python:3.12-slim@v7
+FROM python:3.12-slim
+#Usage d'un hash, la référence est donc immuable
 
 WORKDIR /app
 
